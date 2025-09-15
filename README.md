@@ -42,8 +42,8 @@ CPU 並列処理対応／FFMPEG 統合の高性能動画解析・分類・結合
 1. 本リポジトリをクローン
 
 ```bash
-git clone https://github.com/あなたのアカウント/JuliaVideoPipeline.git
-cd JuliaVideoPipeline
+git clone https://github.com/fk009/Julia_motion_analyze_video_merge.git
+cd Julia_motion_analyze_video_merge
 ```
 
 2. Julia プロジェクト環境をアクティベート
@@ -146,3 +146,15 @@ julia --project=. -t 16 main_improved.jl
 - 各日ごとに `分離詳細_YYYYMMDD.txt` レポートを生成
 
 ***
+
+# メモ
+
+こちらもほとんどをAIによって作成しました。
+最初にGeminiを使って骨組みを作成し、perprexityのラボで複数ファイルに機能を分割しつつ、それぞれ機能を追加しました。
+最終的にCursorを使って細かなバグなどを修正しました。
+初めてほぼすべてをAIを使って作成してみたものなので、いろんなAIツールを使ってみました。
+perprexityのラボは時間を使いますが、思ったよりも性能がよかったです。
+ただ修正したファイルを上げなおしたりするのは手間がかかるので、全体はCLINEやCursorで修正し、それでは解決できない、または小規模な機能についてはこちらを使うといいかもしれません。
+
+
+
